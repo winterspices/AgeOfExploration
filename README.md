@@ -15,11 +15,16 @@ The Asturias is based on a larger variant of spanish carracks in the late 15th c
 
 The large carrack is located at Eastwind, and is bought for 180 gold.
 
+## Cagafuego
+Nuestra Senora de las Islas Occidara, or "Cagafuego", is a large, two-decker Galleon based on a few different late 16th century designs. Inspiration came from many English raze-Galleons.
+
+Located at Huelva for 480 gold, you will want to bring some extra pocket money for the upgrades.
+
+## Huelva
+A large island located north-west of Al'Ankh, south-west of Aestrin.
+
 ## Dependencies
 - BepInEx 5
-
-## Conflicts
-- Cannot be installed alongside HMS Leopard
 
 ## Installation
 [Download](https://github.com/winterspices/AgeOfExploration/releases/latest) the latest release, and unzip the contents into your `Plugins` folder. It should look like this:
@@ -29,4 +34,6 @@ plugins\
     exploration
     exploration.dll
     exploration.manifest
+    explorationscenery
+    explorationscenery.manifest
 ```
