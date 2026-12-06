@@ -12,7 +12,7 @@ namespace exploration
             [HarmonyPatch("OnActivate")]
             public static void Activate(GPButtonRopeWinch __instance)
             {
-                if (GameState.currentBoat.name == "boat cagafuego" && __instance.name == "capstan")
+                if (__instance is GPButtonRopeWinch && __instance.name == "capstan" && GameState.currentBoat && GameState.currentBoat.name == "boat cagafuego")
                 {
                     Debug.Log("Attaching leverage sticks to capstan");
 
@@ -28,7 +28,7 @@ namespace exploration
             [HarmonyPatch("UnStickyClick")]
             public static void UnSticky(GoPointerButton __instance)
             {
-                if (GameState.currentBoat.name == "boat cagafuego" && __instance.name == "capstan")
+                if (__instance is GPButtonRopeWinch && __instance.name == "capstan" && GameState.currentBoat && GameState.currentBoat.name == "boat cagafuego")
                 {
                     Debug.Log("Removing leverage sticks from capstan");
 

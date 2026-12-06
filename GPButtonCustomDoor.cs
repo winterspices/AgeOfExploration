@@ -1,4 +1,6 @@
+using System;
 using System.Collections;
+using System.IO;
 using System.Text.RegularExpressions;
 using UnityEngine;
 
@@ -17,6 +19,10 @@ namespace exploration
 
 		public void Setup()
 		{
+			// if door belongs to an object which is an option part, add the walkCol door to the list of parts
+			BoatPartOption option = transform.parent.GetComponent<BoatPartOption>();
+			
+
 			transform.parent = importedActualBoat;
 			BoxCollider component = GetComponent<BoxCollider>();
 			BoxCollider boxCollider = new GameObject("trapdoor").AddComponent<BoxCollider>();
@@ -27,6 +33,13 @@ namespace exploration
 			boxCollider.transform.localRotation = transform.localRotation;
 			boxCollider.transform.localScale = transform.localScale;
 			walkCol = boxCollider.transform;
+
+			// continue if door belongs to an object which is an option part
+			if (option)
+			{
+				Array.Resize(ref option.childOptions, option.childOptions.Length + 1);
+				option.childOptions[option.childOptions.Length - 1] = boxCollider.gameObject;
+			}
 		}
 
 		public bool IsOpen()
