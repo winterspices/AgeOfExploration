@@ -1,0 +1,7 @@
+/tirpitz/coding/BepInEx/exploration/bin/Debug/net472/exploration.dll
+/tirpitz/coding/BepInEx/exploration/bin/Debug/net472/exploration.pdb
+/tirpitz/coding/BepInEx/exploration/obj/Debug/net472/exploration.GeneratedMSBuildEditorConfig.editorconfig
+/tirpitz/coding/BepInEx/exploration/obj/Debug/net472/exploration.csproj.CoreCompileInputs.cache
+/tirpitz/coding/BepInEx/exploration/obj/Debug/net472/exploration.dll
+/tirpitz/coding/BepInEx/exploration/obj/Debug/net472/exploration.pdb
+/tirpitz/coding/BepInEx/exploration/obj/Debug/net472/exploration.csproj.AssemblyReference.cache
