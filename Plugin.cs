@@ -5,13 +5,13 @@ using UnityEngine;
 
 namespace exploration
 {
-    [BepInPlugin("com.winter.ageofexploration", "Age of Exploration", "0.3.0")]
+    [BepInPlugin("com.winter.ageofexploration", "Age of Exploration", "0.3.1")]
     [BepInDependency("com.winter.customislandapi")]
     public class Plugin : BaseUnityPlugin
     {
         public const string pluginGuid = "com.winter.ageofexploration";
         public const string pluginName = "Age of Exploration";
-        public const string pluginVersion = "0.3.0";
+        public const string pluginVersion = "0.3.1";
 
         private void Awake()
         {
